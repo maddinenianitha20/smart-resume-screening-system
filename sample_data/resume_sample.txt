@@ -1,0 +1,24 @@
+Aditi Sharma
+aditi.sharma@email.com
++91 98765 43210
+
+Summary
+Backend developer with 4 years of experience building scalable REST APIs
+using Python and Flask. Proficient in SQL, MongoDB, AWS, Docker, and Git.
+Experience collaborating with data science teams on machine learning
+integrations.
+
+Skills: Python, Flask, FastAPI, SQL, MongoDB, AWS, Docker, Git, CI/CD
+
+Experience
+Backend Engineer, TechCorp (2021 - Present)
+- Designed and maintained REST APIs serving 1M+ requests/day
+- Migrated legacy SQL services to a microservices architecture on AWS
+- Integrated ML model inference endpoints for the recommendation team
+
+Software Developer, StartUpX (2020 - 2021)
+- Built internal tools using Python and Flask
+- Automated CI/CD pipelines using GitHub Actions
+
+Education
+B.Tech in Computer Science, XYZ University (2016 - 2020)

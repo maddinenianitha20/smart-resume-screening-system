@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Smart Resume Screening System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🧠 Smart Resume Screening System</h1>
+    <p>AI-powered candidate ranking against your job description</p>
+  </header>
+
+  <main class="container">
+    <section class="panel form-panel">
+      <h2>1. Job Details</h2>
+      <form id="screen-form">
+        <label for="job_title">Job Title</label>
+        <input type="text" id="job_title" name="job_title" placeholder="e.g. Backend Engineer" required />
+
+        <label for="job_description">Job Description</label>
+        <textarea id="job_description" name="job_description" rows="6"
+          placeholder="Paste the full job description here..." required></textarea>
+
+        <label for="required_skills">Required Skills (comma-separated)</label>
+        <input type="text" id="required_skills" name="required_skills"
+          placeholder="python, sql, react, aws" />
+
+        <label for="resumes">Upload Resumes (.pdf, .docx, .txt) — multiple allowed</label>
+        <input type="file" id="resumes" name="resumes" accept=".pdf,.docx,.txt" multiple required />
+
+        <button type="submit">Screen Candidates</button>
+      </form>
+      <div id="status"></div>
+    </section>
+
+    <section class="panel results-panel">
+      <h2>2. Ranked Candidates</h2>
+      <div id="results">
+        <p class="empty-state">Results will appear here after screening.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
